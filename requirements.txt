@@ -1,0 +1,2 @@
+oqs==0.5.1
+pycryptodome==3.20.0
